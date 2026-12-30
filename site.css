@@ -27,9 +27,9 @@ dialog[open]{animation:appear .22s ease-out}
 dialog::backdrop{background:#20190d60;backdrop-filter:blur(7px)}
 html:has(dialog[open]){overflow:hidden}
 .dlg-title{margin-bottom:24px}.dlg-title h2{font-size:32px}
-#contact>p{margin-bottom:21px;color:var(--grey);font-size:1rem;font-weight:400}
+#contact>p{margin-bottom:25px;color:var(--grey)}
 .contact-row{border-top:1px solid var(--line);padding-block:15px;min-height:67px}
-.contact-row a{gap:14px;font-size:16px;min-width:0;overflow-wrap:anywhere;font-weight:400}.contact-row a:hover{color:var(--accent)}
+.contact-row a{gap:14px;font-size:16px;min-width:0;overflow-wrap:anywhere;font-weight:300}.contact-row a:hover{color:var(--accent)}
 #contact #notice{color:var(--accent);margin:0;font-size:15px}
 #report{width:min(94vw,710px)}
 #report-body p{margin-block:10px 20px;color:var(--grey);line-height:1.45;font-size:16px}
@@ -231,7 +231,7 @@ h1 em{font-style:normal;color:var(--accent)}
 /* Side-by-side CV */
 #cv{padding-block:var(--section)}
 #cv .section-title{margin-bottom:clamp(28px,2.4vw,54px)}
-/* Keep the two paths on the same baseline at wide widths. */
+/* These two columns use the same Roboto files and type scale as gauravkataria.uk. */
 @font-face{font-family:"Journey Roboto";src:url(fonts/journey-roboto-300.woff) format('woff');font-weight:300;font-display:swap}
 @font-face{font-family:"Journey Roboto";src:url(fonts/journey-roboto-400.woff) format('woff');font-weight:400;font-display:swap}
 @font-face{font-family:"Journey Roboto";src:url(fonts/journey-roboto-700.woff) format('woff');font-weight:700;font-display:swap}
@@ -247,24 +247,17 @@ h1 em{font-style:normal;color:var(--accent)}
  .journey-layout{grid-template-rows:auto repeat(4,auto)}
  .journey-layout>div{display:grid;grid-template-rows:subgrid;grid-row:span 5;grid-template-columns:minmax(0,1fr)}
 }
-.journey-layout h3{font-weight:700;letter-spacing:-.035em}
-.journey-layout .column-heading{font-size:1.5rem;display:flex;align-items:center;gap:10px;padding:16px 0 18px;border-bottom:1px solid var(--line)}
-.column-heading .icon{width:1.06em;height:1.06em;color:var(--accent)}
-.column-heading span{margin-left:auto;font-size:.8125rem;font-weight:400;letter-spacing:0;color:var(--years)}
-.journey-item{position:relative;--mark:clamp(76px,6.65vw,92px);padding:24px 0 21px;border-bottom:1px solid var(--line)}
-.journey-date,.journey-content h3,.journey-content>.org-link{max-width:calc(100% - var(--mark) - 16px)}
-.journey-content h3{text-wrap:balance}
-.journey-item:before{position:absolute;bottom:-1px;left:0;right:0;height:2px;content:"";background:linear-gradient(90deg,var(--bright),transparent 85%);transform-origin:left;transform:scaleX(0);transition:transform .32s ease-out}
-.journey-item:is(:hover,:focus-within):before{transform:scaleX(1)}
-.journey-item li::marker{color:var(--accent);font-size:.88em}
-.journey-date{font-size:.8125rem;letter-spacing:.025em;color:var(--dates);margin-bottom:7px;font-variant-numeric:tabular-nums}
+.journey-layout h3{font-family:var(--type);font-weight:900;letter-spacing:-.035em}
+.journey-layout .column-heading{font-size:1.5rem;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:20px 0;border-bottom:1px solid var(--line)}
+.column-heading span{font-size:.75rem;font-weight:400;letter-spacing:0;color:var(--years)}
+.journey-item{position:relative;padding:25px 112px 25px 0;border-bottom:1px solid var(--line)}
+.journey-date{font-size:.75rem;letter-spacing:.05em;color:var(--dates);margin-bottom:9px}
 .journey-content h3{font-size:1.3125rem;line-height:1.25;overflow-wrap:break-word}
-.org-link{display:inline-block;font-size:.875rem;color:var(--links);margin-top:6px}
-.org-link .icon{display:inline-block;width:1em;height:1em;vertical-align:-.14em}
+.org-link{display:inline-block;font-size:.8125rem;color:var(--links);margin-top:8px}
 .org-link:hover,.org-link:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.journey-content ul{font-size:clamp(.875rem,1.12vw,1rem);font-weight:400;line-height:1.48;color:var(--copy);margin:21px 0 0;padding-left:1.04em}
-.journey-content li{padding-left:.22em;margin:5px 0;text-wrap:pretty;overflow-wrap:break-word}
-.org-logo{position:absolute;top:24px;right:0;width:var(--mark);height:var(--mark);padding:6px;background:#f3f3f4;border:1px solid #ffffff1a;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.journey-content ul{font-size:.8125rem;font-weight:300;color:var(--copy);margin:14px 0 0;padding-left:16px}
+.journey-content li{padding-left:3px;margin:6px 0;text-align:justify;text-align-last:left;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
+.org-logo{position:absolute;top:28px;right:0;width:92px;height:92px;padding:6px;background:#f3f3f4;border:1px solid #ffffff1a;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .org-logo img{width:100%;height:100%;display:block;object-fit:contain}
 .org-logo.logo-harley{background:#000;padding:0;border-color:#393b41}
 .org-logo.logo-cundall{background:#006ba6;border-color:#006ba6}
@@ -273,18 +266,18 @@ h1 em{font-style:normal;color:var(--accent)}
 .org-logo.logo-cambridge{background:#fff;padding:2px}
 .org-logo.logo-ucl{background:#24143c;padding:5px}
 .org-logo.logo-goenka{background:#193c83;padding:0}
-@media(max-width:960px){
+@media(max-width:1100px){
+ .journey-item{padding-right:94px}
+ .org-logo{width:78px;height:78px}
+}
+@media(max-width:900px){
  .journey-layout,.journey-layout>div{display:block}
  .journey-layout>div+div{margin-top:28px}
- .journey-content ul{font-size:.9375rem}
-}
-@media(max-width:540px){
- .journey-item{--mark:clamp(58px,17.7vw,76px);padding:21px 0 17px}
- .org-logo{top:21px;border-radius:12px}
- .journey-content h3{font-size:1.16rem}
- .journey-content ul{margin-top:16px;font-size:.90625rem;line-height:1.45}
- .journey-content li{margin-block:7px}
- .journey-layout .column-heading{font-size:1.32rem}
+ .journey-item{padding-right:0}
+ .journey-date,.journey-content h3,.journey-content>.org-link{max-width:calc(100% - 96px)}
+ .journey-content h3{min-height:46px}
+ .journey-content ul{margin-top:21px}
+ .org-logo{top:26px}
 }
 .credentials{scroll-margin-top:1.4rem;margin-top:clamp(36px,3.4vw,68px)}
 .register-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,2.65vw,54px);margin-top:clamp(22px,1.95vw,45px)}
@@ -292,7 +285,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .register-list a:is(:hover,:focus-visible) b{color:var(--accent)}
 .register-list b,.register-list small{display:block}
 .register-list b{font-size:1rem;line-height:1.24;letter-spacing:-.015em}
-.register-list small{font-size:.84375rem;line-height:1.38;font-weight:400;color:var(--grey);margin-top:4px;text-wrap:pretty;overflow-wrap:anywhere}
+.register-list small{font-size:.84375rem;line-height:1.38;font-weight:300;color:var(--grey);margin-top:4px;text-wrap:pretty;overflow-wrap:anywhere}
 .register-list .badge{width:clamp(56px,4.6vw,64px);height:auto;aspect-ratio:1;box-shadow:0 2px 5px #142f5608,0 5px 18px #142f5608;border-color:#142f561c;border-radius:13px}
 .register-list .badge-iwbi img{filter:brightness(.84) contrast(1.52)}
 @media(max-width:960px){
@@ -494,7 +487,7 @@ footer{border-top:1px solid var(--line);position:relative;isolation:isolate;over
 #nav a{font-weight:400}
 .btn.small{min-height:38px}
 .qualification{font-weight:400;font-size:.8125rem;letter-spacing:.008em}
-.lead{font-size:clamp(.9375rem,1.16vw,1rem);font-weight:400;line-height:1.45;margin-top:1.06rem;letter-spacing:0}
+.lead{font-size:.875rem;line-height:1.45;margin-top:1.06rem;letter-spacing:0}
 .hero-actions{margin-top:1.5rem}
 .hero-actions .btn{min-height:44px}
 @media(max-width:960px) and (min-width:821px){.brand{gap:8px}.wordmark{font-size:.85rem;padding-left:8px}#nav{gap:16px}#nav a{font-size:.8125rem}.bar-actions .btn{padding-inline:12px}}
@@ -510,9 +503,7 @@ footer{border-top:1px solid var(--line);position:relative;isolation:isolate;over
 @media(max-width:344px){.qualification{font-size:.72rem}.brand{gap:6px}.wordmark{padding-left:6px}}
 @media(max-width:344px){.lead{font-size:.75rem;letter-spacing:-.012em}}
 @media(min-width:721px) and (max-width:870px){.lead{font-size:.8125rem;max-width:43vw}}
-#gallery-hint{font-weight:400}
 @media(prefers-reduced-motion:reduce){
- .journey-item:before,.register-list a:is(:hover,:focus-visible) .badge{transform:none;transition:none}
- .journey-item:not(:hover,:focus-within):before{opacity:0}
+ .register-list a:is(:hover,:focus-visible) .badge{transform:none;transition:none}
 }
 .switching-mode :is(a,button,summary,#topbar){transition:none!important}

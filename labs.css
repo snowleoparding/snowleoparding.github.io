@@ -366,12 +366,12 @@ main:has(.bench.enlarged){overflow:visible}
 [data-theme=night] .gallery .model-card .preview{filter:drop-shadow(2px 6px 6px #02081194)}
 .model-card>div:last-child{margin-top:14px}
 .model-card b{display:block;font-size:clamp(.96rem,1.13vw,1.17rem);letter-spacing:-.018em}
-.model-card small{display:block;margin-top:5px;color:var(--grey);font-size:.84375rem;font-weight:400;line-height:1.36}
+.model-card small{display:block;margin-top:4px;color:var(--grey);font-size:.8125rem;line-height:1.33}
 .model-card span{font-size:.82rem}
 .prediction-check{background:var(--warm);border-radius:9px;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;margin:0 0 14px;font-size:.8125rem;font-variant-numeric:tabular-nums}
 .prediction-check span{font-weight:500;color:var(--accent);text-align:right}
 @media(max-width:1190px){
- .model-card small{font-size:.8125rem}
+ .model-card small{font-size:.75rem}
 }
 @media(max-width:960px){
  .gallery .model-card .preview{aspect-ratio:1.4}
